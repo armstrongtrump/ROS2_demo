@@ -1,0 +1,1 @@
+/usr/bin/cc -fPIC -shared -Wl,-soname,libsercli_interfaces__rosidl_generator_c.so -o libsercli_interfaces__rosidl_generator_c.so CMakeFiles/sercli_interfaces__rosidl_generator_c.dir/rosidl_generator_c/sercli_interfaces/srv/detail/calc__functions.c.o  -Wl,-rpath,/opt/ros/humble/lib: /opt/ros/humble/lib/librosidl_runtime_c.so /opt/ros/humble/lib/librcutils.so -ldl -latomic 

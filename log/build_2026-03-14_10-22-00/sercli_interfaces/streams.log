@@ -1,0 +1,237 @@
+[0.012s] Invoking command in '/home/jetson/workspace/build/sercli_interfaces': /usr/bin/cmake /home/jetson/workspace/src/sercli_interfaces -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/jetson/workspace/install/sercli_interfaces
+[0.194s] -- The C compiler identification is GNU 11.4.0
+[0.351s] -- The CXX compiler identification is GNU 11.4.0
+[0.372s] -- Detecting C compiler ABI info
+[0.461s] -- Detecting C compiler ABI info - done
+[0.471s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.473s] -- Detecting C compile features
+[0.474s] -- Detecting C compile features - done
+[0.479s] -- Detecting CXX compiler ABI info
+[0.586s] -- Detecting CXX compiler ABI info - done
+[0.599s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.599s] -- Detecting CXX compile features
+[0.600s] -- Detecting CXX compile features - done
+[0.604s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.793s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.936s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.945s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.956s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.022s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.448s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.695s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.964s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.993s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.995s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.027s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[2.027s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.027s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.027s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.051s] -- Found PythonExtra: .so  
+[2.107s] -- Configuring done
+[2.147s] -- Generating done
+[2.151s] [33mCMake Warning:
+[2.151s]   Manually-specified variables were not used by the project:
+[2.151s] 
+[2.151s]     CATKIN_INSTALL_INTO_PREFIX_ROOT
+[2.151s] 
+[2.151s] [0m
+[2.167s] -- Build files have been written to: /home/jetson/workspace/build/sercli_interfaces
+[2.175s] Invoked command in '/home/jetson/workspace/build/sercli_interfaces' returned '0': /usr/bin/cmake /home/jetson/workspace/src/sercli_interfaces -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/jetson/workspace/install/sercli_interfaces
+[2.178s] Invoking command in '/home/jetson/workspace/build/sercli_interfaces': /usr/bin/cmake --build /home/jetson/workspace/build/sercli_interfaces -- -j4 -l4
+[2.222s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.236s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.253s] [  6%] Built target ament_cmake_python_copy_sercli_interfaces
+[2.645s] running egg_info
+[2.646s] creating sercli_interfaces.egg-info
+[2.657s] writing sercli_interfaces.egg-info/PKG-INFO
+[2.657s] writing dependency_links to sercli_interfaces.egg-info/dependency_links.txt
+[2.657s] writing top-level names to sercli_interfaces.egg-info/top_level.txt
+[2.657s] writing manifest file 'sercli_interfaces.egg-info/SOURCES.txt'
+[2.657s] reading manifest file 'sercli_interfaces.egg-info/SOURCES.txt'
+[2.657s] writing manifest file 'sercli_interfaces.egg-info/SOURCES.txt'
+[2.707s] [  6%] Built target ament_cmake_python_build_sercli_interfaces_egg
+[2.709s] [  6%] Built target sercli_interfaces__cpp
+[2.723s] [  9%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.723s] [ 12%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.724s] [ 16%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.731s] [ 19%] [32mBuilding C object CMakeFiles/sercli_interfaces__rosidl_generator_c.dir/rosidl_generator_c/sercli_interfaces/srv/detail/calc__functions.c.o[0m
+[2.903s] [ 22%] [32m[1mLinking C shared library libsercli_interfaces__rosidl_generator_c.so[0m
+[2.974s] [ 22%] Built target sercli_interfaces__rosidl_generator_c
+[2.987s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[3.140s] [ 29%] [32mBuilding CXX object CMakeFiles/sercli_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/sercli_interfaces/srv/calc__type_support.cpp.o[0m
+[3.162s] [ 32%] [32mBuilding CXX object CMakeFiles/sercli_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/sercli_interfaces/srv/detail/dds_fastrtps/calc__type_support.cpp.o[0m
+[3.195s] [ 35%] [32mBuilding CXX object CMakeFiles/sercli_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/sercli_interfaces/srv/detail/calc__type_support.cpp.o[0m
+[3.502s] [ 38%] [32mBuilding CXX object CMakeFiles/sercli_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/sercli_interfaces/srv/detail/calc__type_support_c.cpp.o[0m
+[3.685s] [ 41%] [32m[1mLinking CXX shared library libsercli_interfaces__rosidl_typesupport_cpp.so[0m
+[3.751s] [ 41%] Built target sercli_interfaces__rosidl_typesupport_cpp
+[3.772s] [ 45%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[3.907s] [ 48%] [32m[1mLinking CXX shared library libsercli_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[3.995s] [ 51%] [32m[1mLinking CXX shared library libsercli_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[4.017s] [ 51%] Built target sercli_interfaces__rosidl_typesupport_introspection_cpp
+[4.036s] [ 54%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[4.126s] [ 54%] Built target sercli_interfaces__rosidl_typesupport_fastrtps_cpp
+[4.154s] [ 58%] [32m[1mLinking CXX shared library libsercli_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[4.259s] [ 61%] [32mBuilding C object CMakeFiles/sercli_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/sercli_interfaces/srv/detail/calc__type_support.c.o[0m
+[4.289s] [ 61%] Built target sercli_interfaces__rosidl_typesupport_fastrtps_c
+[4.316s] [ 64%] [32m[1mLinking C shared library libsercli_interfaces__rosidl_typesupport_introspection_c.so[0m
+[4.357s] [ 64%] Built target sercli_interfaces__rosidl_typesupport_introspection_c
+[4.411s] [ 67%] [32mBuilding CXX object CMakeFiles/sercli_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/sercli_interfaces/srv/calc__type_support.cpp.o[0m
+[4.445s] [ 70%] [32m[1mLinking CXX shared library libsercli_interfaces__rosidl_typesupport_c.so[0m
+[4.506s] [ 70%] Built target sercli_interfaces__rosidl_typesupport_c
+[4.537s] [ 70%] Built target sercli_interfaces
+[4.568s] [ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[4.995s] [ 74%] Built target sercli_interfaces__py
+[5.018s] [ 77%] [32mBuilding C object CMakeFiles/sercli_interfaces__rosidl_generator_py.dir/rosidl_generator_py/sercli_interfaces/srv/_calc_s.c.o[0m
+[5.190s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/sercli_interfaces/libsercli_interfaces__rosidl_generator_py.so[0m
+[5.234s] [ 80%] Built target sercli_interfaces__rosidl_generator_py
+[5.262s] [ 83%] [32mBuilding C object CMakeFiles/sercli_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/sercli_interfaces/_sercli_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[5.262s] [ 87%] [32mBuilding C object CMakeFiles/sercli_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/sercli_interfaces/_sercli_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[5.262s] [ 90%] [32mBuilding C object CMakeFiles/sercli_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/sercli_interfaces/_sercli_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[5.394s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/sercli_interfaces/sercli_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.418s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/sercli_interfaces/sercli_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.419s] [100%] [32m[1mLinking C shared library rosidl_generator_py/sercli_interfaces/sercli_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.462s] [100%] Built target sercli_interfaces__rosidl_typesupport_introspection_c__pyext
+[5.472s] [100%] Built target sercli_interfaces__rosidl_typesupport_c__pyext
+[5.477s] [100%] Built target sercli_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[5.498s] Invoked command in '/home/jetson/workspace/build/sercli_interfaces' returned '0': /usr/bin/cmake --build /home/jetson/workspace/build/sercli_interfaces -- -j4 -l4
+[5.517s] Invoking command in '/home/jetson/workspace/build/sercli_interfaces': /usr/bin/cmake --install /home/jetson/workspace/build/sercli_interfaces
+[5.528s] -- Install configuration: ""
+[5.528s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/ament_index/resource_index/rosidl_interfaces/sercli_interfaces
+[5.528s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces
+[5.528s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/msg
+[5.529s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/msg/rosidl_generator_c__visibility_control.h
+[5.529s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv
+[5.529s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail
+[5.531s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail/calc__struct.h
+[5.532s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail/calc__functions.h
+[5.532s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail/calc__functions.c
+[5.532s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail/calc__type_support.h
+[5.532s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/calc.h
+[5.532s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/environment/library_path.sh
+[5.533s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/environment/library_path.dsv
+[5.533s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/lib/libsercli_interfaces__rosidl_generator_c.so
+[5.533s] -- Set runtime path of "/home/jetson/workspace/install/sercli_interfaces/lib/libsercli_interfaces__rosidl_generator_c.so" to ""
+[5.534s] -- Up-to-date: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces
+[5.534s] -- Up-to-date: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/msg
+[5.534s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[5.534s] -- Up-to-date: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv
+[5.535s] -- Up-to-date: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail
+[5.535s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail/calc__rosidl_typesupport_fastrtps_c.h
+[5.535s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/lib/libsercli_interfaces__rosidl_typesupport_fastrtps_c.so
+[5.535s] -- Set runtime path of "/home/jetson/workspace/install/sercli_interfaces/lib/libsercli_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[5.535s] -- Up-to-date: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces
+[5.535s] -- Up-to-date: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/msg
+[5.536s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[5.536s] -- Up-to-date: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv
+[5.536s] -- Up-to-date: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail
+[5.536s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail/calc__rosidl_typesupport_introspection_c.h
+[5.536s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail/calc__type_support.c
+[5.536s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/lib/libsercli_interfaces__rosidl_typesupport_introspection_c.so
+[5.536s] -- Set runtime path of "/home/jetson/workspace/install/sercli_interfaces/lib/libsercli_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[5.536s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/lib/libsercli_interfaces__rosidl_typesupport_c.so
+[5.537s] -- Set runtime path of "/home/jetson/workspace/install/sercli_interfaces/lib/libsercli_interfaces__rosidl_typesupport_c.so" to ""
+[5.537s] -- Up-to-date: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces
+[5.537s] -- Up-to-date: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/msg
+[5.537s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[5.538s] -- Up-to-date: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv
+[5.538s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/calc.hpp
+[5.538s] -- Up-to-date: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail
+[5.539s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail/calc__struct.hpp
+[5.539s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail/calc__traits.hpp
+[5.539s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail/calc__builder.hpp
+[5.539s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail/calc__type_support.hpp
+[5.539s] -- Up-to-date: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces
+[5.539s] -- Up-to-date: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/msg
+[5.539s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[5.539s] -- Up-to-date: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv
+[5.539s] -- Up-to-date: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail
+[5.540s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail/dds_fastrtps
+[5.540s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail/calc__rosidl_typesupport_fastrtps_cpp.hpp
+[5.540s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/lib/libsercli_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[5.540s] -- Set runtime path of "/home/jetson/workspace/install/sercli_interfaces/lib/libsercli_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[5.540s] -- Up-to-date: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces
+[5.541s] -- Up-to-date: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv
+[5.541s] -- Up-to-date: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail
+[5.541s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail/calc__rosidl_typesupport_introspection_cpp.hpp
+[5.541s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/include/sercli_interfaces/sercli_interfaces/srv/detail/calc__type_support.cpp
+[5.541s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/lib/libsercli_interfaces__rosidl_typesupport_introspection_cpp.so
+[5.542s] -- Set runtime path of "/home/jetson/workspace/install/sercli_interfaces/lib/libsercli_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[5.542s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/lib/libsercli_interfaces__rosidl_typesupport_cpp.so
+[5.543s] -- Set runtime path of "/home/jetson/workspace/install/sercli_interfaces/lib/libsercli_interfaces__rosidl_typesupport_cpp.so" to ""
+[5.543s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/environment/pythonpath.sh
+[5.544s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/environment/pythonpath.dsv
+[5.545s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces-0.0.0-py3.10.egg-info
+[5.545s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[5.545s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[5.545s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[5.545s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[5.546s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces
+[5.547s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/sercli_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[5.548s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/libsercli_interfaces__rosidl_generator_py.so
+[5.549s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/sercli_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[5.549s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/_sercli_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[5.549s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/sercli_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[5.549s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/_sercli_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[5.549s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/_sercli_interfaces_s.ep.rosidl_typesupport_c.c
+[5.550s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/__init__.py
+[5.550s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/srv
+[5.550s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/srv/_calc.py
+[5.550s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/srv/_calc_s.c
+[5.550s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/srv/__init__.py
+[5.604s] Listing '/home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces'...
+[5.604s] Compiling '/home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/__init__.py'...
+[5.604s] Listing '/home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/srv'...
+[5.604s] Compiling '/home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/srv/__init__.py'...
+[5.604s] Compiling '/home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/srv/_calc.py'...
+[5.611s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/sercli_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[5.611s] -- Set runtime path of "/home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/sercli_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[5.612s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/sercli_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[5.612s] -- Set runtime path of "/home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/sercli_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[5.612s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/sercli_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[5.612s] -- Set runtime path of "/home/jetson/workspace/install/sercli_interfaces/local/lib/python3.10/dist-packages/sercli_interfaces/sercli_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[5.612s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/lib/libsercli_interfaces__rosidl_generator_py.so
+[5.613s] -- Set runtime path of "/home/jetson/workspace/install/sercli_interfaces/lib/libsercli_interfaces__rosidl_generator_py.so" to ""
+[5.614s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/srv/Calc.idl
+[5.615s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/srv/Calc.srv
+[5.615s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/srv/Calc_Request.msg
+[5.616s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/srv/Calc_Response.msg
+[5.616s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/ament_index/resource_index/package_run_dependencies/sercli_interfaces
+[5.616s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/ament_index/resource_index/parent_prefix_path/sercli_interfaces
+[5.617s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/environment/ament_prefix_path.sh
+[5.617s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/environment/ament_prefix_path.dsv
+[5.617s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/environment/path.sh
+[5.618s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/environment/path.dsv
+[5.618s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/local_setup.bash
+[5.618s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/local_setup.sh
+[5.618s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/local_setup.zsh
+[5.619s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/local_setup.dsv
+[5.619s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/package.dsv
+[5.619s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/ament_index/resource_index/packages/sercli_interfaces
+[5.619s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/export_sercli_interfaces__rosidl_generator_cExport.cmake
+[5.620s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/export_sercli_interfaces__rosidl_generator_cExport-noconfig.cmake
+[5.620s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/export_sercli_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[5.620s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/export_sercli_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[5.620s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/sercli_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[5.620s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/sercli_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[5.621s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/sercli_interfaces__rosidl_typesupport_cExport.cmake
+[5.621s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/sercli_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[5.621s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/export_sercli_interfaces__rosidl_generator_cppExport.cmake
+[5.621s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/export_sercli_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[5.622s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/export_sercli_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[5.622s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/sercli_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[5.622s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/sercli_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[5.622s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/sercli_interfaces__rosidl_typesupport_cppExport.cmake
+[5.623s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/sercli_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[5.623s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/export_sercli_interfaces__rosidl_generator_pyExport.cmake
+[5.623s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/export_sercli_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[5.623s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/rosidl_cmake-extras.cmake
+[5.623s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.624s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[5.624s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[5.624s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[5.624s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.624s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[5.625s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/sercli_interfacesConfig.cmake
+[5.625s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/cmake/sercli_interfacesConfig-version.cmake
+[5.625s] -- Installing: /home/jetson/workspace/install/sercli_interfaces/share/sercli_interfaces/package.xml
+[5.628s] Invoked command in '/home/jetson/workspace/build/sercli_interfaces' returned '0': /usr/bin/cmake --install /home/jetson/workspace/build/sercli_interfaces

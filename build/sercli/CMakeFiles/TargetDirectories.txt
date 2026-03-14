@@ -1,0 +1,9 @@
+/home/jetson/workspace/build/sercli/CMakeFiles/uninstall.dir
+/home/jetson/workspace/build/sercli/CMakeFiles/sercli_uninstall.dir
+/home/jetson/workspace/build/sercli/CMakeFiles/test.dir
+/home/jetson/workspace/build/sercli/CMakeFiles/edit_cache.dir
+/home/jetson/workspace/build/sercli/CMakeFiles/rebuild_cache.dir
+/home/jetson/workspace/build/sercli/CMakeFiles/list_install_components.dir
+/home/jetson/workspace/build/sercli/CMakeFiles/install.dir
+/home/jetson/workspace/build/sercli/CMakeFiles/install/local.dir
+/home/jetson/workspace/build/sercli/CMakeFiles/install/strip.dir

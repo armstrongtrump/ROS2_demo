@@ -1,0 +1,16 @@
+/home/jetson/workspace/install/sercli/lib/sercli/server_node.py
+/home/jetson/workspace/install/sercli/share/ament_index/resource_index/package_run_dependencies/sercli
+/home/jetson/workspace/install/sercli/share/ament_index/resource_index/parent_prefix_path/sercli
+/home/jetson/workspace/install/sercli/share/sercli/environment/ament_prefix_path.sh
+/home/jetson/workspace/install/sercli/share/sercli/environment/ament_prefix_path.dsv
+/home/jetson/workspace/install/sercli/share/sercli/environment/path.sh
+/home/jetson/workspace/install/sercli/share/sercli/environment/path.dsv
+/home/jetson/workspace/install/sercli/share/sercli/local_setup.bash
+/home/jetson/workspace/install/sercli/share/sercli/local_setup.sh
+/home/jetson/workspace/install/sercli/share/sercli/local_setup.zsh
+/home/jetson/workspace/install/sercli/share/sercli/local_setup.dsv
+/home/jetson/workspace/install/sercli/share/sercli/package.dsv
+/home/jetson/workspace/install/sercli/share/ament_index/resource_index/packages/sercli
+/home/jetson/workspace/install/sercli/share/sercli/cmake/sercliConfig.cmake
+/home/jetson/workspace/install/sercli/share/sercli/cmake/sercliConfig-version.cmake
+/home/jetson/workspace/install/sercli/share/sercli/package.xml

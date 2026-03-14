@@ -1,0 +1,6 @@
+{
+  "package_name": "sercli_interfaces",
+  "non_idl_tuples": [
+    "/home/jetson/workspace/src/sercli_interfaces:srv/Calc.srv"
+  ]
+}
